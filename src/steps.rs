@@ -248,7 +248,7 @@ impl Backup {
             None => {
                 let now: DateTime<Utc> = Utc::now();
                 let time = now.format("%Y%m%d_%H%M");
-                format!("{}_at_{}", &self.options.core, &time)
+                format!("{}_at_{}", self.options.core, time)
             }
         };
         let ext = self.archive_compression.get_ext();

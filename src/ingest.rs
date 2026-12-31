@@ -100,7 +100,7 @@ impl Iterator for ArchiveReader {
             return None;
         }
         let mut compressed = self.archive.by_index(self.entry_index).unwrap();
-        let zip_name = compressed.name().to_string();
+        let zip_name: String = compressed.name().unwrap().into_owned();
         let mut zip_contents = String::new();
         let reading = compressed.read_to_string(&mut zip_contents);
         match reading {
