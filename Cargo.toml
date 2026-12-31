@@ -1,12 +1,11 @@
 [package]
 name = "solrcopy"
-version = "0.9.2"
+version = "0.9.3"
 edition = "2024"
 rust-version = "1.88"
 
 authors = ["Juarez Rudsatz <juarezr@gmail.com>"]
 description = "Command line tool useful for migration, transformations, backup, and restore of documents stored inside cores of Apache Solr"
-homepage = "https://github.com/juarezr/solrcopy"
 repository = "https://github.com/juarezr/solrcopy"
 documentation = "https://docs.rs/solrcopy"
 license = "GPL-3.0-only"
